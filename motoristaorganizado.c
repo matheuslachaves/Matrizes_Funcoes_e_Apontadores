@@ -15,23 +15,15 @@ int main(void)
 	
 	// 1 3 5 7 9 10 8 6 4 2
 	
-	for(i=0; i < 10; i++)
+	for(i = 0; i < 5; i++)
 	{
-		if(i % 2 == 0)
-		{
-			idadeorganizada[j] = idadepassageiros[i];
-			printf("%d ", idadeorganizada[j]);
-			j++;
-		}
-	}
-	for(i=9; i >= 0; i--)
-	{
-		if(i % 2 != 0)
-		{
-			idadeorganizada[j] = idadepassageiros[i];
-			printf("%d ", idadeorganizada[j]);
-			j++;
-		}
+		idadeorganizada[j] = idadepassageiros[i];
+		printf("%d ", idadeorganizada[j]);
+		j++;
+
+		idadeorganizada[j] = idadepassageiros[9 - i];
+		printf("%d ", idadeorganizada[j]);
+		j++;
 	}
 	printf("\n\n");
 
