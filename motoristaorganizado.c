@@ -12,8 +12,7 @@ int main(void)
 		scanf_s("%d", &idadepassageiros[i]);
 	}
 	printf("\nIdades dos passageiros organizados tal como o motorista pediu:\n\n");
-	
-	// 1 3 5 7 9 10 8 6 4 2
+
 	
 	for(i = 0; i < 5; i++)
 	{
